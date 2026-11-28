@@ -1,0 +1,40 @@
+import { createContext, useContext, useState } from "react";
+
+const CurrencyContext = createContext();
+
+export function CurrencyProvider({ children }) {
+
+  const [devise, setDevise] = useState("MAD");
+
+  const taux = {
+    MAD: 1,
+    EUR: 0.092,
+    USD: 0.10
+  };
+
+  function formatPrix(montantEnMAD) {
+
+    const prix = montantEnMAD * taux[devise];
+
+    return prix.toFixed(2) + " " + devise;
+  }
+
+  return (
+    <CurrencyContext.Provider
+      value={{ devise, setDevise, formatPrix }}
+    >
+      {children}
+    </CurrencyContext.Provider>
+  );
+}
+
+export function useCurrency() {
+
+  const context = useContext(CurrencyContext);
+
+  if (!context) {
+    throw new Error("useCurrency doit être utilisé dans CurrencyProvider");
+  }
+
+  return context;
+}

@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f5fa;
+}
+
+.container {
+  width: 90%;
+  max-width: 750px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+h1 {
+  color: #243b64;
+}
+
+h2 {
+  color: #333;
+}
+
+p {
+  color: #555;
+}
+
+.accueil {
+  padding: 30px 0;
+}
+
+.main-button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 7px;
+  background-color: #2864dc;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.main-button:hover {
+  background-color: #1749ad;
+}
+
+.progression {
+  margin: 25px 0;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background-color: #e1e5ed;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #2864dc;
+  transition: width 0.3s;
+}
+
+.question-card {
+  margin: 25px 0;
+  padding: 20px;
+  background-color: #f8f9fc;
+  border-radius: 10px;
+}
+
+.choix-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.choix-button {
+  padding: 15px;
+  border: 2px solid #dce1ea;
+  border-radius: 7px;
+  background-color: white;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.choix-button:hover:not(:disabled) {
+  background-color: #edf2ff;
+  border-color: #2864dc;
+}
+
+.choix-button:disabled {
+  cursor: not-allowed;
+}
+
+.choix-button.correct {
+  background-color: #d4edda;
+  border-color: #28a745;
+  color: #155724;
+}
+
+.choix-button.incorrect {
+  background-color: #f8d7da;
+  border-color: #dc3545;
+  color: #721c24;
+}
+
+.feedback {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.resultat {
+  padding: 20px 0;
+}
+
+.questions-ratees {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.erreur-item {
+  margin: 15px 0;
+  padding: 15px;
+  border-left: 4px solid #dc3545;
+  background-color: #fff2f2;
+  border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+
+  .container {
+    width: 95%;
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .choix-button {
+    font-size: 14px;
+  }
+
+}

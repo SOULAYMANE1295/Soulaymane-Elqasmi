@@ -1,0 +1,52 @@
+body {
+  font-family: Arial;
+  background-color: #f2f2f2;
+  margin: 0;
+}
+
+.navbar {
+  background-color: #1d3557;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.user-menu {
+  background-color: white;
+  color: black;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.user-menu input,
+.user-menu select {
+  padding: 8px;
+  margin: 5px;
+}
+
+button {
+  background-color: #1d3557;
+  color: white;
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.shop {
+  text-align: center;
+  padding: 30px;
+}
+
+.product-card {
+  background-color: white;
+  width: 250px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px #ccc;
+}
